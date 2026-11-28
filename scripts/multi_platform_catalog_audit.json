@@ -2,9 +2,9 @@
   "generatedAt": "2026-11-21T03:09:08.662Z",
   "summary": {
     "totalScanned": 249,
-    "readyToHarvest": 209,
+    "readyToHarvest": 208,
     "inProgress": 1,
-    "alreadyPublished": 35,
+    "alreadyPublished": 36,
     "crossPlatformDuplicates": 4
   },
   "platformStats": [
@@ -615,10 +615,11 @@
       "slug": "takhta-rahasia-suamiku-sang-sopir",
       "totalEpisodes": 40,
       "coverUrl": "https://assets.stardusttv.cc/ai_cover/30196/787/cover_15050.jpg",
-      "status": "READY_TO_HARVEST",
+      "status": "COMPLETED",
       "reason": "",
       "normKey": "takhtarahasiasuamikusangsopir",
-      "isDubbing": false
+      "isDubbing": false,
+      "completedAt": "2026-11-28T20:00:43.432Z"
     },
     {
       "platformId": "flextv",
